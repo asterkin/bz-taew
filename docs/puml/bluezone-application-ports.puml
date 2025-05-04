@@ -1,0 +1,26 @@
+@startuml
+left to right direction
+component BlueZone {
+portin "ForCarDrivers" as ForCarDrivers_in
+portin "ForParkingInspectors" as ForParkingInspectors_in
+portin "ForAdministrators" as ForAdministrators_in
+portout "ForPayments" as ForPayments_out
+portout "ForStoringTickets" as ForStoringTickets_out
+portout "ForStoringParkingRates" as ForStoringParkingRates_out
+portout "ForObtainingDateTime" as ForObtainingDateTime_out
+}
+component CarDriversUI
+CarDriversUI -(0- ForCarDrivers_in
+component ParkingInspectorUI
+ParkingInspectorUI-(0- ForParkingInspectors_in
+component AdministratorUI
+AdministratorUI-(0- ForAdministrators_in
+component PaymentService
+ForPayments_out -(0- PaymentService
+component TicketsStore
+component ParkingRatesStore
+ForStoringTickets_out -(0- TicketsStore
+ForStoringParkingRates_out -(0- ParkingRatesStore
+component SystemClock
+ForObtainingDateTime_out -(0- SystemClock
+@enduml
