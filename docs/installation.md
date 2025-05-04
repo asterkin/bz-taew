@@ -1,19 +1,29 @@
 # Installation
 
-This is reposiotry is supposed to be included in a programming language specific repository as a [github subtree](https://docs.github.com/en/get-started/using-git/about-git-subtree-merges) using the following command:
+This repository is intended to be included in a language-specific project as a [GitHub subtree](https://docs.github.com/en/get-started/using-git/about-git-subtree-merges), using the following command:
 
 ```shell
-# Add as subtree named 'common'
 git subtree add --prefix=common https://github.com/asterkin/bluezone-app.git main
 ```
 
-To install system modules, common for all programming languages (e.g. UML diagrams generation), invoke:
+## Installing Common Tools
+
+To install system-wide dependencies common to all language-specific projects (e.g., UML diagram generation), run:
 
 ```shell
-./scripts/install.sh
+./common/scripts/install.sh
 ```
 
-## UML Diagrams Generation
+## Updating the Subtree
 
-The [Makefile](../Makefile) included in this repository provides a generic solution for generating UML diagrams from the [PlantUML](https://pdf.plantuml.net/1.2021.1/PlantUML_Language_Reference_Guide_en.pdf) specification source file.
-***TODO: guidelines how to use it the language-specific projects***
+To pull the latest version of this repository into your language-specific project:
+
+```shell
+./common/scripts/pull.sh
+```
+
+## UML Diagram Generation
+
+The [Makefile](../Makefile) included in this repository provides a reusable setup for generating UML diagrams from [PlantUML](https://pdf.plantuml.net/1.2021.1/PlantUML_Language_Reference_Guide_en.pdf) source files.
+
+> **TODO**: Add guidelines for how to use the Makefile in language-specific projects.
