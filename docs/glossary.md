@@ -6,7 +6,7 @@ This glossary consolidates key terms used throughout the **BlueZone Application*
 
 ## General Terms
 
-- **Actor**: A person or system that interacts with the application to achieve a specific goal. In BlueZone, the main actors are Car Driver, Parking Inspector, and Administrator.
+- **Actor**: A person, organization, or system (including operating system–provided services) that interacts with the application to achieve a specific goal. In BlueZone, the primary actors are Car Driver, Parking Inspector, Administrator, and the System Clock.
 
 - **Use Case**: A specific, goal-driven interaction between an actor and the system. Use cases define functional behavior and form the basis for acceptance criteria and architectural boundaries.
 
@@ -28,6 +28,8 @@ This glossary consolidates key terms used throughout the **BlueZone Application*
 
 - **Parking Status**: The system-determined state of a car in a particular zone—legal or illegal—based on existing tickets.
 
+- **System Clock**: An external time source provided by the operating system or environment. It is treated as an actor when the application depends on it for current time values (e.g., calculating expiration times or scheduling actions). Although not a user-driven system, it represents an immutable dependency outside the application's control.
+
 ---
 
 ## Technical Terms
@@ -47,5 +49,3 @@ This glossary consolidates key terms used throughout the **BlueZone Application*
 - **Tag**: A Gherkin annotation (e.g., `@fast`, `@admin`) used to categorize, filter, or control the execution of scenarios and features in acceptance tests.
 
 ---
-
-Let me know if you'd like diagram terms, domain modeling definitions, or CI-related concepts added later.
