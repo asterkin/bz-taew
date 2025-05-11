@@ -1,4 +1,4 @@
-# ADR-003: Use Gherkin for Acceptance Test Specifications
+# ADR-004: Use Gherkin for Acceptance Test Specifications
 
 ## Status
 Accepted

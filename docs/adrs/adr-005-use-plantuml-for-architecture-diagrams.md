@@ -1,4 +1,4 @@
-# ADR-004: Use PlantUML for Architecture Diagrams
+# ADR-005: Use PlantUML for Architecture Diagrams
 
 ## Status
 Accepted

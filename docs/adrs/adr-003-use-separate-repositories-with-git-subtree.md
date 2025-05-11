@@ -1,4 +1,4 @@
-# ADR-002: Use Separate Repositories with Git Subtree for Shared Specifications and Language-Specific Implementations
+# ADR-003: Use Separate Repositories with Git Subtree for Shared Specifications and Language-Specific Implementations
 
 ## Status
 Accepted

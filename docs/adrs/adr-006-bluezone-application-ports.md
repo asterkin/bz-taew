@@ -1,4 +1,4 @@
-# ADR-005: BlueZone Application Ports
+# ADR-006: BlueZone Application Ports
 
 ## Status
 Accepted

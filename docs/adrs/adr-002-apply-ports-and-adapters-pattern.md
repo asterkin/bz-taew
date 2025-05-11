@@ -1,4 +1,4 @@
-# ADR-001: Apply "Ports and Adapters" Architecture Pattern
+# ADR-002: Apply "Ports and Adapters" Architecture Pattern
 
 ## Status
 Accepted
