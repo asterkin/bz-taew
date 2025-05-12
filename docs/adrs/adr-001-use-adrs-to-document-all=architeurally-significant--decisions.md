@@ -30,6 +30,16 @@ We will use **Architecture Decision Records (ADRs)** to document all **architect
   - **Common ADRs**, applicable to all language implementations.
   - **Language-Specific ADRs**, applicable only within a given ecosystem (e.g., Python, TypeScript).
 
+### Naming Convention
+
+Common architectural decisions that apply to all language implementations are recorded as `adr-XXX.md`.
+
+Language-specific decisions are recorded using the format `adr-<language>-XXX.md`, for example:
+- `adr-py-001.md` for Python-specific decisions.
+- `adr-ts-001.md` for TypeScript-specific decisions.
+
+This convention avoids numbering conflicts and keeps language concerns clearly scoped, while maintaining a unified decision record structure.
+
 ## Consequences
 
 - Architectural reasoning becomes **explicit, inspectable, and revisitable**.
