@@ -1,11 +1,11 @@
-# ADR-006: BlueZone Application Ports
+# ADR-005: BlueZone Application Ports
 
 ## Status
 Accepted
 
 ## Context
 
-In the "Ports and Adapters" architecture adopted by the BlueZone application (see [ADR-001](./ADR-001.md)), **ports** serve as abstract interaction boundaries between the core application and its external environment—whether that be external actors (driving ports), infrastructure services (driven ports), or internal concerns (e.g., storage or time access).
+In the "Ports and Adapters" architecture adopted by the BlueZone application (see [ADR-002: Apply Ports and Adapters Arhitectural Pattern](./adr-002-apply-ports-and-adapters-pattern.md)), **ports** serve as abstract interaction boundaries between the core application and its external environment—whether that be external actors (driving ports), infrastructure services (driven ports), or internal concerns (e.g., storage or time access).
 
 This ADR defines the **initial complete set of application ports**, derived from:
 - Use case specifications (external driving ports),

@@ -1,4 +1,4 @@
-# ADR-007: Provide Full Support for Strong Typing Without Enforcing It
+# ADR-006: Provide Full Support for Strong Typing Without Enforcing It
 
 ## Status
 Accepted
