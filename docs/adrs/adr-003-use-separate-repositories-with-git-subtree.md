@@ -77,6 +77,3 @@ This strategy:
 - [Focus on Core Value and Keep Cloud Infrastructure Flexible (Sterkin, 2025)](https://medium.com/@asher-sterkin/focus-on-core-value-and-keep-cloud-infrastructure-flexible-with-ports-adapters-af79c5fa1e56)
 - [Hexagonal Architecture (Cockburn)](https://alistair.cockburn.us/hexagonal-architecture/)
 - [Git Subtree Documentation (GitHub)](https://docs.github.com/en/get-started/using-git/about-git-subtree-merges)
-
-## Date
-2025-05-04

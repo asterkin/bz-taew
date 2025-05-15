@@ -59,6 +59,3 @@ Each language-specific repository will:
 
 - [Cucumber documentation](https://cucumber.io/docs/gherkin/)
 - [Set-Based Engineering in Software](https://medium.com/@asher-sterkin/focus-on-core-value-and-keep-cloud-infrastructure-flexible-with-ports-adapters-af79c5fa1e56)
-
-## Date
-2025-05-04

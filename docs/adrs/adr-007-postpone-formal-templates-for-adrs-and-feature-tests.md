@@ -1,7 +1,6 @@
-# ADR-008: Postpone Formal Templates for ADRs and Feature Tests
+# ADR-007: Postpone Formal Templates for ADRs and Feature Tests
 
 ## Status
-
 Accepted
 
 ## Context

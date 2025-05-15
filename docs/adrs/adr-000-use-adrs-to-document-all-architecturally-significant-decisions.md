@@ -1,7 +1,6 @@
-# ADR-001: Use Architecture Decision Records (ADRs) to Document All Architecturally Significant Decisions
+# ADR-000: Use Architecture Decision Records (ADRs) to Document All Architecturally Significant Decisions
 
 ## Status
-
 Accepted
 
 ## Context

@@ -1,22 +1,26 @@
-# ADR-005: Use PlantUML for Architecture Diagrams
+# ADR-001: Use PlantUML for Architecture Diagrams
 
 ## Status
 Accepted
 
 ## Context
 
-As the BlueZone project aims to support multiple competing implementations using the “Ports and Adapters” architecture and Set-Based Engineering principles, it becomes essential to maintain shared architectural documentation that is:
+As established in [ADR-000: Use Architecture Decision Records (ADRs)](./adr-000-use-adrs-to-document-all-architecturally-significant-decisions.md), architecturally significant choices must be made explicit, version-controlled, and maintainable over time.
 
-- **Readable** and **consistent** across technology stacks
-- **Version-controlled** alongside the source code
-- **Maintainable** in plain text formats (for diffs, reviews, and CI)
-- **Capable of expressing diverse views** such as class diagrams, component diagrams, and sequence flows
+To support this, we require a consistent approach to visualizing architecture, system behavior, and design artifacts. These diagrams must be:
 
-We require a diagramming tool that integrates cleanly with the Git-based workflow and supports automated documentation pipelines.
+- **Readable** and consistent across languages and technology stacks
+- **Maintained as plain text** to support version control, diffing, and peer review
+- **Integrated into CI pipelines** and documentation workflows
+- **Flexible enough** to represent various system views, including static structure and dynamic interactions
+
+Traditional GUI-based tools fall short in collaborative, Git-based environments due to binary formats and lack of automation. Instead, we seek a lightweight, text-based solution that aligns with our engineering practices.
+
+PlantUML is a widely adopted tool that satisfies these requirements. This ADR formalizes its adoption as the standard for all architecture and design diagrams in the project.
 
 ## Decision
 
-We will use **PlantUML** as the standard tool for generating all architecture, design, and interaction diagrams in the BlueZone project.
+We will use **PlantUML** as the standard tool for generating all architecture, design, and interaction diagrams in the **BlueZone** project.
 
 PlantUML offers:
 
@@ -27,7 +31,8 @@ PlantUML offers:
 
 ### Integration
 
-- All `.puml` source files will be stored under the `diagrams/` directory in the `bluezone-app` repository.
+- All `.puml` source files will be stored under the `./docs/puml` folder.
+- All resulting `.png` diagram files produced by PluntUML will be stored under the `./docs/diagrams` folder.
 - A standard `Makefile` will support rendering `.puml` files to `.png` and `.svg` targets using the shared `plantuml.jar` binary.
 - The `scripts/install.sh` script will install Java and download the correct version of PlantUML for local and CI use.
 
@@ -55,7 +60,4 @@ Generated diagrams will be committed alongside their `.puml` source unless proje
 
 - [PlantUML Language Reference Guide](https://plantuml.com/guide)
 - [PlantUML CLI Usage](https://plantuml.com/command-line)
-- [Set-Based Engineering in Software (Sterkin, 2025)](https://medium.com/@asher-sterkin/focus-on-core-value-and-keep-cloud-infrastructure-flexible-with-ports-adapters-af79c5fa1e56)
 
-## Date
-2025-05-04

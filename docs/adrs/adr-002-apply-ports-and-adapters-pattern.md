@@ -50,6 +50,3 @@ To support internal variability and promote maintainability, the architecture wi
 ---
 
 *A visual representation of the system’s ports, adapters, and strategy components will be added in a future ADR, once use case analysis and service partitioning are finalized.*
-
-## Date
-2025-05-04
