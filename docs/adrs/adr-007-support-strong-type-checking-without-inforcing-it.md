@@ -1,7 +1,6 @@
 # ADR-007: Provide Full Support for Strong Typing Without Enforcing It
 
 ## Status
-
 Accepted
 
 ## Context

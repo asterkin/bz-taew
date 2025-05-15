@@ -57,8 +57,6 @@ The initial structure of external and internal ports will be illustrated in the 
 
 ![Initial Port Definitions](../diagrams/bluezone-application-ports.png)
 
-*Diagram to be produced and committed separately.*
-
 ## Benefits
 
 - Provides a clear, consistent interface model for core application logic
@@ -81,10 +79,8 @@ The initial structure of external and internal ports will be illustrated in the 
 
 ## References
 
-- [ADR-001: Ports and Adapters Architecture](./ADR-001.md)
-- [ADR-003: Use Gherkin for Acceptance Tests](./ADR-003.md)
-- [ADR-004: Use PlantUML for Diagrams](./ADR-004.md)
+- [ADR-001: Use PlantUML for Diagrams](./adr-001-use-plantuml-for-architecture-diagrams.md)
+- [ADR-002: Apply Ports and Adapters Architecture Patterns](./adr-002-apply-ports-and-adapters-pattern.md)
+- [ADR-004: Use Gherkin for Acceptance Tests](./adr-004-use-gherkin-for-acceptance-test-specifications.md)
 - [Set-Based Engineering and Ports Model (Sterkin, 2025)](https://medium.com/@asher-sterkin/focus-on-core-value-and-keep-cloud-infrastructure-flexible-with-ports-adapters-af79c5fa1e56)
 
-## Date
-2025-05-04

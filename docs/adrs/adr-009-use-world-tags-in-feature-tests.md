@@ -34,7 +34,7 @@ To support both styles without enforcing either, BlueZone adopts a consistent ta
 
 ## Related
 
-- [ADR-004](./adr-004-use-gherkin-for-acceptance-test-specifications.md): Use Gherkin for Acceptance Test Specifications
-- [ADR-006](./adr-006-bluezone-application-ports.md): BlueZone Application Ports
-- [ADR-007](./adr-007-support-strong-type-checking-without inforcing-it.md): Provide Full Support for Strong Typing Without Enforcing It
+- [ADR-004: Use Gherkin for Acceptance Test Specifications](./adr-004-use-gherkin-for-acceptance-test-specifications.md)
+- [ADR-006: BlueZone Application Ports](./adr-006-bluezone-application-ports.md)
+- [ADR-007: Provide Full Support for Strong Typing Without Enforcing It](./adr-007-support-strong-type-checking-without-inforcing-it.md)
 
