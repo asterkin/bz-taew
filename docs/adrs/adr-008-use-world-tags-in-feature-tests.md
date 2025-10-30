@@ -16,7 +16,7 @@ To support both styles without enforcing either, BlueZone adopts a consistent ta
 
 1. **All feature files must include a `@world.<actor>` tag**, where `<actor>` corresponds to the initiating driving port for the test scenario.
 
-2. Tag values must follow the naming of primary driving ports defined in [ADR-005](./adr-005-bluezone-application-ports.md), namely:
+2. Tag values must follow the naming of primary driving ports defined in [ADR-005](./adr-005-bz-taew-ports.md), namely:
    - `@world.ForCarDrivers`
    - `@world.ForParkingInspectors`
    - `@world.ForAdministrators`
@@ -35,6 +35,6 @@ To support both styles without enforcing either, BlueZone adopts a consistent ta
 ## Related
 
 - [ADR-004: Use Gherkin for Acceptance Test Specifications](./adr-004-use-gherkin-for-acceptance-test-specifications.md)
-- [ADR-005: BlueZone Application Ports](./adr-005-bluezone-application-ports.md)
+- [ADR-005: BlueZone Application Ports](./adr-005-bz-taew-ports.md)
 - [ADR-006: Provide Full Support for Strong Typing Without Enforcing It](./adr-006-support-strong-type-checking-without-inforcing-it.md)
 

@@ -55,7 +55,7 @@ These will also reside in the `ports/` package and may eventually be reused acro
 
 The initial structure of external and internal ports will be illustrated in the following diagram:
 
-![Initial Port Definitions](../diagrams/bluezone-application-ports.png)
+![Initial Port Definitions](../diagrams/bz-taew-ports.png)
 
 ## Benefits
 
